@@ -1,1 +1,1 @@
-# COVID-19-Data-Analysis
+End-to-end EDA pipeline on COVID-19 datasets using Python Pandas. Includes data ingestion, preprocessing (missing values, type casting), and normalization. Applies groupby aggregations, time-series analysis, and statistical summaries to evaluate regional and temporal trends. Visualizations are used to interpret case growth and recovery patterns.
